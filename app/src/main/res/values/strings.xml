@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Afya Bora Patient Register</string>
+
+    <string-array name="wards_array">
+        <item>Outpatient</item>
+        <item>Maternity</item>
+        <item>Paediatrics</item>
+        <item>Surgical</item>
+    </string-array>
+
+    <string-array name="wards_filter_array">
+        <item>All Wards</item>
+        <item>Outpatient</item>
+        <item>Maternity</item>
+        <item>Paediatrics</item>
+        <item>Surgical</item>
+    </string-array>
+</resources>
